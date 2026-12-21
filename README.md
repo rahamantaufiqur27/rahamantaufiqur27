@@ -17,4 +17,4 @@ Each runs on public U.S. data, ships with tests, and states its limitations.
 
 Environmental monitoring networks · environmental data integration · PFAS and emerging contaminants · explainable models for infrastructure · geospatial risk assessment · resource recovery
 
-Publications: [Google Scholar](https://scholar.google.com/citations?user=bqV1cgsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/taufiqur-rahaman-30320730a)
+Website: [rahamantaufiqur27.github.io](https://rahamantaufiqur27.github.io/) · Publications: [Google Scholar](https://scholar.google.com/citations?user=bqV1cgsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/taufiqur-rahaman-30320730a)
