@@ -10,6 +10,9 @@ Doctoral researcher in Industrial Engineering at Lamar University. I work on the
 | [water-sensor-network-analytics](https://github.com/rahamantaufiqur27/water-sensor-network-analytics) | Sensor placement under a budget, fault-versus-event classification, and maintenance scheduling |
 | [pfas-treatment-selector](https://github.com/rahamantaufiqur27/pfas-treatment-selector) | Screening-level PFAS treatment selection built on EPA's published bed-life regressions and cost curves |
 | [water-system-compliance-risk](https://github.com/rahamantaufiqur27/water-system-compliance-risk) | An auditable risk score for Safe Drinking Water Act noncompliance, with reasons for every prediction |
+| [air-quality-monitoring-gaps](https://github.com/rahamantaufiqur27/air-quality-monitoring-gaps) | Where the regulatory PM2.5 monitoring network has gaps: coverage, completeness, and agreement between collocated monitors |
+| [wastewater-resource-recovery](https://github.com/rahamantaufiqur27/wastewater-resource-recovery) | National screening of energy and nutrient recovery potential at wastewater treatment works |
+| [ground-subsidence-gnss](https://github.com/rahamantaufiqur27/ground-subsidence-gnss) | Vertical land motion from GNSS station records, as ground truth for InSAR subsidence mapping |
 
 Each runs on public U.S. data, ships with tests, and states its limitations.
 
