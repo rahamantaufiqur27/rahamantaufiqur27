@@ -13,11 +13,14 @@ Doctoral researcher in Industrial Engineering at Lamar University. I work on the
 | [air-quality-monitoring-gaps](https://github.com/rahamantaufiqur27/air-quality-monitoring-gaps) | Where the regulatory PM2.5 monitoring network has gaps: coverage, completeness, and agreement between collocated monitors |
 | [wastewater-resource-recovery](https://github.com/rahamantaufiqur27/wastewater-resource-recovery) | National screening of energy and nutrient recovery potential at wastewater treatment works |
 | [ground-subsidence-gnss](https://github.com/rahamantaufiqur27/ground-subsidence-gnss) | Vertical land motion from GNSS station records, as ground truth for InSAR subsidence mapping |
+| [water-network-digital-twin](https://github.com/rahamantaufiqur27/water-network-digital-twin) | What-if engine for water distribution networks: pipe breaks, source outages and demand surges, with pipe criticality ranking |
+| [extreme-rainfall-design](https://github.com/rahamantaufiqur27/extreme-rainfall-design) | Design-storm depths from long NOAA station records, and a spatially aware test of whether they have changed |
+| [stream-salinity-trends](https://github.com/rahamantaufiqur27/stream-salinity-trends) | Long-term trends in stream specific conductance at USGS sites, tested with the seasonal Kendall method |
 
 Each runs on public U.S. data, ships with tests, and states its limitations.
 
 #### Research
 
-Environmental monitoring networks · environmental data integration · PFAS and emerging contaminants · explainable models for infrastructure · geospatial risk assessment · resource recovery
+Environmental monitoring networks · environmental data integration · PFAS and emerging contaminants · explainable models for infrastructure · infrastructure resilience · geospatial risk assessment · resource recovery
 
 Website: [rahamantaufiqur27.github.io](https://rahamantaufiqur27.github.io/) · Publications: [Google Scholar](https://scholar.google.com/citations?user=bqV1cgsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/taufiqur-rahaman-30320730a)
