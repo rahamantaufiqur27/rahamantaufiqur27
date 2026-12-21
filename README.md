@@ -1,0 +1,20 @@
+### Taufiqur Rahaman
+
+Doctoral researcher in Industrial Engineering at Lamar University. I work on the data and analytics behind water and air infrastructure: where to put sensors, how to combine what different agencies record, how to choose treatment, and how to build models that an engineer or a regulator can check by hand.
+
+#### Projects
+
+| Project | What it does |
+|---|---|
+| [water-quality-data-integration](https://github.com/rahamantaufiqur27/water-quality-data-integration) | Brings USGS sensor readings and EPA drinking-water system records into one layered warehouse, with sensor diagnostics and GIS outputs |
+| [water-sensor-network-analytics](https://github.com/rahamantaufiqur27/water-sensor-network-analytics) | Sensor placement under a budget, fault-versus-event classification, and maintenance scheduling |
+| [pfas-treatment-selector](https://github.com/rahamantaufiqur27/pfas-treatment-selector) | Screening-level PFAS treatment selection built on EPA's published bed-life regressions and cost curves |
+| [water-system-compliance-risk](https://github.com/rahamantaufiqur27/water-system-compliance-risk) | An auditable risk score for Safe Drinking Water Act noncompliance, with reasons for every prediction |
+
+Each runs on public U.S. data, ships with tests, and states its limitations.
+
+#### Research
+
+Environmental monitoring networks · environmental data integration · PFAS and emerging contaminants · explainable models for infrastructure · geospatial risk assessment · resource recovery
+
+Publications: [Google Scholar](https://scholar.google.com/citations?user=bqV1cgsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/taufiqur-rahaman-30320730a)
